@@ -61,7 +61,7 @@ jobs:
       - name: Extract release notes
         run: python3 .github/scripts/extract_release_notes.py "$RELEASE_VERSION"
       - name: Create tagged release
-        uses: softprops/action-gh-release@79ade1b0108a09296cab4edce196ffe93c37fbdc # v3
+        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3
         with:
           tag_name: ${{ needs.pypi-publish.outputs.release-version }}
           name: ${{ needs.pypi-publish.outputs.release-version }}
