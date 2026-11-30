@@ -32,7 +32,7 @@ jobs:
       # The closed-PR event's default ref points at the PR head branch, which
       # delete-branch-on-merge removes; check out the merge commit instead.
       - name: Checkout
-        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ github.event.pull_request.merge_commit_sha }}
       - name: Install uv
@@ -55,7 +55,7 @@ jobs:
       RELEASE_VERSION: ${{ needs.pypi-publish.outputs.release-version }}
     steps:
       - name: Checkout
-        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ github.event.pull_request.merge_commit_sha }}
       - name: Extract release notes
